@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hurricane Melissa Relief - Jamaica</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Jamaican Colors */
+    .bg-jamaican-green { background-color: #007847; color: white; }
+    .bg-jamaican-gold { background-color: #FCD116; color: black; }
+    .bg-jamaican-black { background-color: #000000; color: white; }
+    .btn-jamaican { background-color: #FCD116; color: black; font-weight: bold; }
+    .btn-jamaican:hover { background-color: #e6c80d; color: black; }
+
+    .hero {
+      background: url('https://via.placeholder.com/1600x600') center/cover no-repeat;
+      height: 600px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+    }
+    .hero p {
+      font-size: 1.5rem;
+    }
+
+    .card img {
+      object-fit: cover;
+      height: 200px;
+    }
+    article img {
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-jamaican-black">
+    <div class="container">
+      <a class="navbar-brand" href="#">Melissa Relief Jamaica</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#articles">Articles</a></li>
+          <li class="nav-item"><a class="nav-link" href="#help">How to Help</a></li>
+          <li class="nav-item"><a class="nav-link" href="#impact">Impact</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stories">Stories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#volunteer">Volunteer</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-jamaican ms-2" href="#donate">Donate</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div>
+      <h1>Rebuild Lives After Hurricane Melissa</h1>
+      <p>Together, we can bring hope and relief to communities in Jamaica.</p>
+      <a href="#donate" class="btn btn-jamaican btn-lg me-2">Donate Now</a>
+      <a href="#volunteer" class="btn btn-light btn-lg">Volunteer</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">About Hurricane Melissa</h2>
+      <p class="text-center mb-4">
+        Hurricane Melissa caused widespread devastation in Jamaica, destroying homes, schools, and livelihoods. Thousands of families require urgent aid including food, water, shelter, and medical assistance. Your support helps us bring hope and rebuild communities.
+      </p>
+      <div class="row text-center">
+        <div class="col-md-4">
+          <h3>5,000+</h3>
+          <p>Homes Damaged</p>
+        </div>
+        <div class="col-md-4">
+          <h3>20,000+</h3>
+          <p>People Affected</p>
+        </div>
+        <div class="col-md-4">
+          <h3>50+</h3>
+          <p>Schools & Hospitals Impacted</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Articles Section -->
+  <section id="articles" class="py-5 bg-jamaican-green text-white">
+    <div class="container">
+      <h2 class="text-center mb-4">News & Articles</h2>
+      <div class="row">
+        
+        <article class="col-md-4 mb-4">
+          <img src="https://via.placeholder.com/400x200" alt="Article 1">
+          <h5 class="mt-2">Hurricane Melissa Update</h5>
+          <p>Recent relief efforts in Kingston are helping families recover quickly after the hurricane's destruction. Volunteers are rebuilding homes and distributing essentials.</p>
+          <a href="#" class="btn btn-jamaican btn-sm">Read More</a>
+        </article>
+
+        <article class="col-md-4 mb-4">
+          <img src="https://via.placeholder.com/400x200" alt="Article 2">
+          <h5 class="mt-2">Volunteer Spotlight</h5>
+          <p>Meet James, a volunteer who helped rebuild dozens of homes in St. Ann. His story inspires others to join the relief efforts and make a real difference.</p>
+          <a href="#" class="btn btn-jamaican btn-sm">Read More</a>
+        </article>
+
+        <article class="col-md-4 mb-4">
+          <img src="https://via.placeholder.com/400x200" alt="Article 3">
+          <h5 class="mt-2">Community Recovery Initiatives</h5>
+          <p>Local schools and hospitals are reopening thanks to generous donations. See how your support is changing lives every day.</p>
+          <a href="#" class="btn btn-jamaican btn-sm">Read More</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- How to Help Section -->
+  <section id="help" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">How You Can Help</h2>
+      <div class="row text-center">
+        <div class="col-md-4 mb-3">
+          <h4>Donate</h4>
+          <p>Provide critical resources like food, clean water, and medical supplies.</p>
+          <a href="#donate" class="btn btn-jamaican">Donate Now</a>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h4>Volunteer</h4>
+          <p>Join local relief efforts to help families rebuild their lives.</p>
+          <a href="#volunteer" class="btn btn-jamaican">Sign Up</a>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h4>Spread Awareness</h4>
+          <p>Share our campaign on social media to reach more supporters.</p>
+          <a href="#" class="btn btn-jamaican">Share</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Section -->
+  <section id="impact" class="py-5 bg-jamaican-gold">
+    <div class="container">
+      <h2 class="text-center mb-4">Impact of Your Support</h2>
+      <div class="row text-center">
+        <div class="col-md-4 mb-3">
+          <h5>$25</h5>
+          <p>Provides clean water for a family of four for a week</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>$50</h5>
+          <p>Provides emergency food supplies for a family</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h5>$100</h5>
+          <p>Helps rebuild temporary shelters for displaced families</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories Section -->
+  <section id="stories" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Faces of Resilience</h2>
+      <div class="row text-center">
+
+        <!-- Story 1: Survivor -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 border-0">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Survivor Story">
+            <div class="card-body">
+              <p class="card-text">
+                <strong>Maria, Kingston:</strong> “Thanks to volunteers, we now have shelter and food for our children.”
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Story 2: Volunteer -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 border-0">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Volunteer Story">
+            <div class="card-body">
+              <p class="card-text">
+                <strong>James, Volunteer:</strong> “Seeing families smile again made every effort worthwhile.”
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Story 3: Community Recovery -->
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 border-0">
+            <img src="https://via.placeholder.com/300x200" class="card-img-top" alt="Community Recovery">
+            <div class="card-body">
+              <p class="card-text">
+                <strong>Local School, St. Ann:</strong> “The school is reopening thanks to donations.”
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer / Donate Section -->
+  <section id="volunteer" class="py-5 bg-jamaican-green text-white">
+    <div class="container">
+      <h2 class="text-center mb-4">Join Us</h2>
+      <form class="row g-3">
+        <div class="col-md-6">
+          <input type="text" class="form-control" placeholder="Name" required>
+        </div>
+        <div class="col-md-6">
+          <input type="email" class="form-control" placeholder="Email" required>
+        </div>
+        <div class="col-md-6">
+          <input type="tel" class="form-control" placeholder="Phone">
+        </div>
+        <div class="col-md-6">
+          <input type="text" class="form-control" placeholder="Skills / Interests">
+        </div>
+        <div class="col-12">
+          <textarea class="form-control" placeholder="Availability / Notes" rows="3"></textarea>
+        </div>
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-jamaican btn-lg">Submit</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-jamaican-black text-white py-4">
+    <div class="container text-center">
+      <p>&copy; 2025 Hurricane Melissa Relief Jamaica | All Rights Reserved</p>
+      <p>Email: info@melissareliefjm.org | Phone: +1 876 555 1234</p>
+      <div>
+        <a href="#" class="text-white me-3">Facebook</a>
+        <a href="#" class="text-white me-3">Twitter</a>
+        <a href="#" class="text-white">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
